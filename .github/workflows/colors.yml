@@ -1,0 +1,33 @@
+name: Wallpaper colours
+
+on:
+  push:
+    branches: [wallique]
+    paths: [wallique.json]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: colors
+  cancel-in-progress: true
+
+jobs:
+  colors:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: wallique
+      - run: pip install pillow
+      - run: python .github/colors.py
+      - name: Save
+        run: |
+          git add colors.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update wallpaper colours"
+          git pull --rebase origin wallique
+          git push origin HEAD:wallique
