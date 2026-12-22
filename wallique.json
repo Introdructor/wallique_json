@@ -1,69 +1,6 @@
 [
   {
     "author": "Introdructor",
-    "name": "Lantern_Boat",
-    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/lantern-boat-1797980741166387.png",
-    "collections": "Glows",
-    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_lantern-boat-1797980741166387.jpg"
-  },
-  {
-    "author": "Introdructor",
-    "name": "Surfboards - Summer",
-    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/surfboards-summer-1797978648051932.png",
-    "collections": "Minimals",
-    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_surfboards-summer-1797978648051932.jpg"
-  },
-  {
-    "author": "Introdructor",
-    "name": "Orange Cooler - Sunshine",
-    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/orange-cooler-sunshine-1797978648051937.png",
-    "collections": "Minimals",
-    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_orange-cooler-sunshine-1797978648051937.jpg"
-  },
-  {
-    "author": "Introdructor",
-    "name": "Windsock - Periwinkle",
-    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/windsock-periwinkle-1797978648051938.png",
-    "collections": "Minimals",
-    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_windsock-periwinkle-1797978648051938.jpg"
-  },
-  {
-    "author": "Introdructor",
-    "name": "Cactus - Sage Green",
-    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/cactus-sage-green-1797978648051940.png",
-    "collections": "Minimals",
-    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_cactus-sage-green-1797978648051940.jpg"
-  },
-  {
-    "author": "Introdructor",
-    "name": "Planet - Twilight Violet",
-    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/planet-twilight-violet-1797978648051942.png",
-    "collections": "Minimals",
-    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_planet-twilight-violet-1797978648051942.jpg"
-  },
-  {
-    "author": "Introdructor",
-    "name": "Sail - Ocean",
-    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/sail-ocean-1797978648051943.png",
-    "collections": "Minimals",
-    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_sail-ocean-1797978648051943.jpg"
-  },
-  {
-    "author": "Introdructor",
-    "name": "Popsicle - Peach",
-    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/popsicle-peach-1797978648051944.png",
-    "collections": "Minimals",
-    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_popsicle-peach-1797978648051944.jpg"
-  },
-  {
-    "author": "Introdructor",
-    "name": "Pendant Lamp - Lavender",
-    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/pendant-lamp-lavender-1797978648051945.png",
-    "collections": "Minimals",
-    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_pendant-lamp-lavender-1797978648051945.jpg"
-  },
-  {
-    "author": "Introdructor",
     "name": "Camper Van",
     "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/camper-van-1797978648051946.png",
     "collections": "Glows",
@@ -131,6 +68,69 @@
     "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/stairway-1797978648051955.png",
     "collections": "Glows",
     "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_stairway-1797978648051955.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Lantern_Boat",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/lantern-boat-1797980741166387.png",
+    "collections": "Glows",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_lantern-boat-1797980741166387.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Surfboards - Summer",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/surfboards-summer-1797978648051932.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_surfboards-summer-1797978648051932.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Orange Cooler - Sunshine",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/orange-cooler-sunshine-1797978648051937.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_orange-cooler-sunshine-1797978648051937.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Windsock - Periwinkle",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/windsock-periwinkle-1797978648051938.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_windsock-periwinkle-1797978648051938.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Cactus - Sage Green",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/cactus-sage-green-1797978648051940.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_cactus-sage-green-1797978648051940.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Planet - Twilight Violet",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/planet-twilight-violet-1797978648051942.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_planet-twilight-violet-1797978648051942.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Sail - Ocean",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/sail-ocean-1797978648051943.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_sail-ocean-1797978648051943.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Popsicle - Peach",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/popsicle-peach-1797978648051944.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_popsicle-peach-1797978648051944.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Pendant Lamp - Lavender",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/pendant-lamp-lavender-1797978648051945.png",
+    "collections": "Minimals",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_pendant-lamp-lavender-1797978648051945.jpg"
   },
   {
     "author": "Introdructor",
