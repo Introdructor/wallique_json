@@ -37,6 +37,8 @@ function message() {
 }
 
 async function main() {
+  // started by hand on GitHub: only tries whether everything is in place
+  const check = process.env.GITHUB_EVENT_NAME === 'workflow_dispatch';
   if (!process.env.FIREBASE_KEY) throw new Error('The secret FIREBASE_KEY is missing.');
   let key;
   try {
@@ -67,9 +69,9 @@ async function main() {
   await post(
     `https://fcm.googleapis.com/v1/projects/${key.project_id}/messages:send`,
     { Authorization: `Bearer ${access_token}`, 'Content-Type': 'application/json' },
-    JSON.stringify({ message: message() })
+    JSON.stringify({ message: message(), validate_only: check })
   );
-  console.log('Sent.');
+  console.log(check ? 'The key works. Nothing was sent.' : 'Sent.');
 }
 
 main().catch((e) => {

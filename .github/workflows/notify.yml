@@ -1,7 +1,8 @@
 name: Notify users
-run-name: ${{ github.event.client_payload.title || 'New wallpapers' }}
+run-name: ${{ github.event_name == 'workflow_dispatch' && 'Check the key' || github.event.client_payload.title || 'New wallpapers' }}
 
-# "Notify users" in the admin app starts this.
+# "Notify users" in the admin app starts this. Started by hand it only checks the
+# key and sends nothing.
 on:
   repository_dispatch:
     types: [notify]
