@@ -1,6 +1,146 @@
 [
   {
     "author": "Introdructor",
+    "name": "Cable Car",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/cable-car-1798025331504509.png",
+    "collections": "Glows",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_cable-car-1798025331504509.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Deep Dive",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/deep-dive-1798025331504514.png",
+    "collections": "Glows",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_deep-dive-1798025331504514.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Desert Portal",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/desert-portal-1798025331504517.png",
+    "collections": "Glows",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_desert-portal-1798025331504517.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Floating Island",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/floating-island-1798025331504520.png",
+    "collections": "Glows",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_floating-island-1798025331504520.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Greenhouse",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/greenhouse-1798025331504525.png",
+    "collections": "Glows",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_greenhouse-1798025331504525.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Last Bus Stop",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/last-bus-stop-1798025331504527.png",
+    "collections": "Glows",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_last-bus-stop-1798025331504527.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Lava Lake",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/lava-lake-1798025331504529.png",
+    "collections": "Glows",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_lava-lake-1798025331504529.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Mushroom Cottage",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/mushroom-cottage-1798025331504532.png",
+    "collections": "Glows",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_mushroom-cottage-1798025331504532.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Noodle Stall",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/noodle-stall-1798025331504534.png",
+    "collections": "Glows",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_noodle-stall-1798025331504534.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Northern Igloo",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/northern-igloo-1798025331504536.png",
+    "collections": "Glows",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_northern-igloo-1798025331504536.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Rainy Window",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/rainy-window-1798025331504539.png",
+    "collections": "Glows",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_rainy-window-1798025331504539.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Ship in a Bottle",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/ship-in-a-bottle-1798025331504543.png",
+    "collections": "Glows",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_ship-in-a-bottle-1798025331504543.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Sky Lanterns",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/sky-lanterns-1798025331504545.png",
+    "collections": "Glows",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_sky-lanterns-1798025331504545.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Sleeping Fox",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/sleeping-fox-1798025331504547.png",
+    "collections": "Glows",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_sleeping-fox-1798025331504547.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Snow Globe",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/snow-globe-1798025331504550.png",
+    "collections": "Glows",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_snow-globe-1798025331504550.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Space Cat",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/space-cat-1798025331504552.png",
+    "collections": "Glows",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_space-cat-1798025331504552.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Star Fishing",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/star-fishing-1798025331504555.png",
+    "collections": "Glows",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_star-fishing-1798025331504555.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Storybook",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/storybook-1798025331504558.png",
+    "collections": "Glows",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_storybook-1798025331504558.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Sunset Swing",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/sunset-swing-1798025331504560.png",
+    "collections": "Glows",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_sunset-swing-1798025331504560.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Treehouse",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/treehouse-1798025331504562.png",
+    "collections": "Glows",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_treehouse-1798025331504562.jpg"
+  },
+  {
+    "author": "Introdructor",
     "name": "Glowing Doorway",
     "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/glowing-doorway-1797978648051949.png",
     "collections": "Glows",
