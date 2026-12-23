@@ -1,6 +1,8 @@
-// Tells every phone with notifications on to look at the new wallpaper list.
-// Wallique itself then works out what is new there and shows it.
+// Sends what the admin app asks for to every phone with notifications on.
+// For new wallpapers, Wallique itself works out what is new and shows it. News
+// brings its own words: { kind: 'news', id, title, text, opens, category, update }.
 const { createSign } = require('crypto');
+const { readFileSync } = require('fs');
 
 const TOKENS = 'https://oauth2.googleapis.com/token';
 
@@ -9,6 +11,29 @@ async function post(url, headers, body) {
   const text = await response.text();
   if (!response.ok) throw new Error(`Google answered ${response.status}: ${text}`);
   return JSON.parse(text);
+}
+
+function message() {
+  const event = JSON.parse(readFileSync(process.env.GITHUB_EVENT_PATH, 'utf8'));
+  const asked = event.client_payload || {};
+  const data = { version: process.env.GITHUB_SHA };
+  if (asked.kind === 'news') {
+    data.kind = 'news';
+    for (const name of ['id', 'title', 'text', 'opens', 'category', 'update']) {
+      if (asked[name]) data[name] = String(asked[name]).slice(0, 300);
+    }
+    if (!data.id || !data.title || !data.text) throw new Error('The message has no words.');
+  }
+  return {
+    topic: 'new_wallpapers',
+    data,
+    android: {
+      priority: 'HIGH',
+      ttl: '259200s', // phones that are off get it when they are back within three days
+      // only the newest list matters, but every piece of news does
+      ...(data.kind ? {} : { collapse_key: 'new_wallpapers' }),
+    },
+  };
 }
 
 async function main() {
@@ -42,14 +67,7 @@ async function main() {
   await post(
     `https://fcm.googleapis.com/v1/projects/${key.project_id}/messages:send`,
     { Authorization: `Bearer ${access_token}`, 'Content-Type': 'application/json' },
-    JSON.stringify({
-      message: {
-        topic: 'new_wallpapers',
-        data: { version: process.env.GITHUB_SHA },
-        // phones that are off get it when they are back within three days
-        android: { priority: 'HIGH', ttl: '259200s', collapse_key: 'new_wallpapers' },
-      },
-    })
+    JSON.stringify({ message: message() })
   );
   console.log('Sent.');
 }

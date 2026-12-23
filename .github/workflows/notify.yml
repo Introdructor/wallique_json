@@ -1,4 +1,5 @@
 name: Notify users
+run-name: ${{ github.event.client_payload.title || 'New wallpapers' }}
 
 # "Notify users" in the admin app starts this.
 on:
@@ -8,8 +9,6 @@ on:
 
 permissions:
   contents: read
-
-concurrency: notify
 
 jobs:
   notify:
