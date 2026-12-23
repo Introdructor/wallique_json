@@ -1,4 +1,37 @@
 {
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/glowing-doorway-1797978648051949.png": {
+    "purple": 34,
+    "pink": 29
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/camper-van-1797978648051946.png": {
+    "red": 33
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/firefly-jar-1797978648051947.png": {
+    "black": 60
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/glowing-tent-1797978648051950.png": {
+    "blue": 62
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/hidden-cove-1797978648051950.png": {
+    "purple": 56,
+    "pink": 22
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/lantern-boat-1797978648051951.png": {
+    "teal": 40,
+    "blue": 20
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/lost-sheep-1797978648051952.png": {
+    "purple": 63
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/night-train-1797978648051953.png": {
+    "red": 30
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/phone-booth-1797978648051955.png": {
+    "blue": 79
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/stairway-1797978648051955.png": {
+    "green": 40
+  },
   "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/lantern-boat-1797980741166387.png": {
     "teal": 37
   },
@@ -26,39 +59,6 @@
   },
   "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/pendant-lamp-lavender-1797978648051945.png": {
     "white": 51
-  },
-  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/camper-van-1797978648051946.png": {
-    "red": 33
-  },
-  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/firefly-jar-1797978648051947.png": {
-    "black": 60
-  },
-  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/glowing-doorway-1797978648051949.png": {
-    "purple": 34,
-    "pink": 29
-  },
-  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/glowing-tent-1797978648051950.png": {
-    "blue": 62
-  },
-  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/hidden-cove-1797978648051950.png": {
-    "purple": 56,
-    "pink": 22
-  },
-  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/lantern-boat-1797978648051951.png": {
-    "teal": 40,
-    "blue": 20
-  },
-  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/lost-sheep-1797978648051952.png": {
-    "purple": 63
-  },
-  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/night-train-1797978648051953.png": {
-    "red": 30
-  },
-  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/phone-booth-1797978648051955.png": {
-    "blue": 79
-  },
-  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/stairway-1797978648051955.png": {
-    "green": 40
   },
   "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/cabin-winter-slate-1797978648051957.png": {
     "blue": 65
@@ -1282,6 +1282,9 @@
   "https://i.imgur.com/RDoeaqM.png": {
     "red": 35
   },
+  "https://i.imgur.com/zvsgrMA.png": {
+    "green": 94
+  },
   "https://i.imgur.com/72uSbOw.png": {
     "black": 53,
     "blue": 47
@@ -1294,6 +1297,9 @@
   },
   "https://i.imgur.com/tqI793w.png": {
     "red": 52
+  },
+  "https://i.imgur.com/2kXh9vz.png": {
+    "purple": 31
   },
   "https://i.imgur.com/iiekBZi.png": {},
   "https://i.imgur.com/LYqDsqu.png": {
@@ -1324,13 +1330,22 @@
     "purple": 67,
     "blue": 33
   },
+  "https://i.imgur.com/eRkGk78.png": {
+    "orange": 90
+  },
   "https://i.imgur.com/PYUevYa.png": {
     "blue": 48,
     "teal": 44
   },
+  "https://i.imgur.com/Ab0kkUy.png": {
+    "purple": 44
+  },
   "https://i.imgur.com/gNSTYcQ.png": {
     "blue": 73,
     "purple": 27
+  },
+  "https://i.imgur.com/KtjTnpb.png": {
+    "purple": 67
   },
   "https://i.imgur.com/RwXZKpD.png": {
     "yellow": 100
@@ -1351,6 +1366,9 @@
   "https://i.imgur.com/HFQEKG3.png": {
     "green": 48
   },
+  "https://i.imgur.com/IM6lUsB.png": {
+    "red": 100
+  },
   "https://i.imgur.com/HLrRoc1.png": {
     "blue": 41
   },
@@ -1362,6 +1380,47 @@
   },
   "https://i.imgur.com/BhOLg9v.png": {
     "black": 73
+  },
+  "https://i.imgur.com/xL1yD7Q.png": {
+    "white": 66
+  },
+  "https://i.imgur.com/TBaANtX.png": {
+    "red": 96
+  },
+  "https://i.imgur.com/8Ej1CX6.png": {
+    "orange": 96
+  },
+  "https://i.imgur.com/ilOzndG.png": {
+    "purple": 37,
+    "pink": 31,
+    "red": 25
+  },
+  "https://i.imgur.com/GOFlt8e.png": {
+    "black": 96
+  },
+  "https://i.imgur.com/C263dvo.png": {
+    "green": 50,
+    "yellow": 27
+  },
+  "https://i.imgur.com/6EJCscS.png": {
+    "orange": 30,
+    "red": 24
+  },
+  "https://i.imgur.com/pAyB8Tm.png": {
+    "black": 82
+  },
+  "https://i.imgur.com/XwHhXZp.png": {
+    "teal": 40
+  },
+  "https://i.imgur.com/QgC5iZs.png": {
+    "black": 94
+  },
+  "https://i.imgur.com/yhjuh68.png": {
+    "black": 64,
+    "yellow": 36
+  },
+  "https://i.imgur.com/sxIXkte.png": {
+    "teal": 100
   },
   "https://github.com/Introdructor/images/raw/main/wsedits/0001-3911057428_20210706_171536_0000.png": {
     "black": 65,
