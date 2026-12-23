@@ -1,0 +1,22 @@
+name: Notify users
+
+# "Notify users" in the admin app starts this.
+on:
+  repository_dispatch:
+    types: [notify]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency: notify
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node .github/notify.js
+        env:
+          FIREBASE_KEY: ${{ secrets.FIREBASE_KEY }}
