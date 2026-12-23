@@ -26,8 +26,8 @@ jobs:
         run: |
           git add colors.json
           git diff --cached --quiet && exit 0
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "Introdructor"
+          git config user.email "56420114+Introdructor@users.noreply.github.com"
           git commit -m "Update wallpaper colours"
           git pull --rebase origin wallique
           git push origin HEAD:wallique
