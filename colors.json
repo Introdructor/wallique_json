@@ -1,4 +1,204 @@
 {
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/totality-1798233169239270.png": {
+    "black": 52,
+    "purple": 23
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/keeper-1798233169239271.png": {
+    "black": 78
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/northern-veil-1798233169239272.png": {
+    "black": 76
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/refraction-1798233169239273.png": {
+    "black": 89
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/still-water-1798233169239274.png": {
+    "black": 60,
+    "blue": 37
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/elevation-1798233169239275.png": {
+    "black": 97
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/first-ripple-1798233169239276.png": {
+    "black": 77,
+    "blue": 21
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/night-shift-1798233169239277.png": {
+    "black": 88
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/dune-sea-1798233169239278.png": {
+    "purple": 45
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/ridgelines-1798233169239279.png": {
+    "blue": 69
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/drift-1798233169239280.png": {
+    "black": 64,
+    "blue": 30
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/balance-1798233169239281.png": {
+    "black": 93
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/kept-light-1798233169239282.png": {
+    "black": 91
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/monsoon-glass-1798233169239283.png": {
+    "black": 81
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/event-horizon-1798233169239284.png": {
+    "black": 88
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/star-chart-1798233169239285.png": {
+    "black": 90
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/rising-lanterns-1798233169239286.png": {
+    "purple": 36
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/crossing-1798233169239287.png": {
+    "black": 52,
+    "purple": 40
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/spiral-arm-1798233169239288.png": {
+    "black": 89
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/signal-path-1798233169239289.png": {
+    "blue": 43,
+    "purple": 20
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/patience-1798233169239290.png": {
+    "black": 66,
+    "blue": 34
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/incense-1798233169239291.png": {
+    "black": 97
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/let-go-1798233169239292.png": {
+    "black": 86
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/threshold-1798233169239293.png": {
+    "black": 83
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/moonstair-1798233169239294.png": {
+    "black": 68,
+    "purple": 26
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/sundown-drive-1798233169239295.png": {
+    "purple": 31
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/last-autumn-leaf-1798233169239296.png": {
+    "black": 93
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/swell-1798233169239297.png": {
+    "blue": 56
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/slow-growth-1798233169239298.png": {
+    "black": 74,
+    "purple": 26
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/resting-pulse-1798233169239299.png": {
+    "black": 92
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/sand-and-time-1798233169239300.png": {
+    "black": 91
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/orrery-1798233169239301.png": {
+    "black": 97
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/way-out-1798233169239302.png": {
+    "black": 60,
+    "purple": 40
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/quiet-cabin-1798233169239303.png": {
+    "blue": 86
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/tether-1798233169239304.png": {
+    "blue": 37
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/above-the-noise-1798233169239305.png": {
+    "purple": 43,
+    "blue": 36
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/deep-song-1798233169239306.png": {
+    "blue": 56
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/vanishing-point-1798233169239307.png": {
+    "black": 59,
+    "purple": 29
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thousandth-crane-1798233169239308.png": {
+    "black": 90
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/aperture-1798233169239309.png": {
+    "black": 95
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/bamboo-moon-1798233169239310.png": {
+    "black": 92
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/make-a-wish-1798233169239311.png": {
+    "blue": 51
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/black-lotus-pool-1798233169239312.png": {
+    "black": 87
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/shared-shelter-1798233169239313.png": {
+    "blue": 37
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/lantern-boat-1797978648051951.png": {
+    "teal": 40,
+    "blue": 20
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/night-train-1797978648051953.png": {
+    "red": 30
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/phone-booth-1797978648051955.png": {
+    "blue": 79
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/stairway-1797978648051955.png": {
+    "green": 40
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/treehouse-1798025331504562.png": {
+    "teal": 42
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/ship-in-a-bottle-1798025331504543.png": {
+    "orange": 43
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/star-fishing-1798025331504555.png": {
+    "blue": 53
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/glowing-doorway-1797978648051949.png": {
+    "purple": 34,
+    "pink": 29
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/camper-van-1797978648051946.png": {
+    "red": 33
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/rainy-window-1798025331504539.png": {
+    "blue": 50
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/sleeping-fox-1798025331504547.png": {
+    "black": 59,
+    "green": 30
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/floating-island-1798025331504520.png": {
+    "purple": 42,
+    "pink": 20
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/lava-lake-1798025331504529.png": {
+    "red": 43
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/northern-igloo-1798025331504536.png": {
+    "blue": 64
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/sky-lanterns-1798025331504545.png": {
+    "pink": 25,
+    "red": 22
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/storybook-1798025331504558.png": {
+    "red": 44
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/sunset-swing-1798025331504560.png": {
+    "orange": 44
+  },
   "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/cable-car-1798025331504509.png": {
     "purple": 33,
     "blue": 30
@@ -7,10 +207,6 @@
     "blue": 51
   },
   "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/desert-portal-1798025331504517.png": {},
-  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/floating-island-1798025331504520.png": {
-    "purple": 42,
-    "pink": 20
-  },
   "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/greenhouse-1798025331504525.png": {
     "teal": 33
   },
@@ -18,56 +214,17 @@
     "blue": 27,
     "teal": 20
   },
-  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/lava-lake-1798025331504529.png": {
-    "red": 43
-  },
   "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/mushroom-cottage-1798025331504532.png": {
     "purple": 45
   },
   "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/noodle-stall-1798025331504534.png": {
     "black": 61
   },
-  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/northern-igloo-1798025331504536.png": {
-    "blue": 64
-  },
-  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/rainy-window-1798025331504539.png": {
-    "blue": 50
-  },
-  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/ship-in-a-bottle-1798025331504543.png": {
-    "orange": 43
-  },
-  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/sky-lanterns-1798025331504545.png": {
-    "pink": 25,
-    "red": 22
-  },
-  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/sleeping-fox-1798025331504547.png": {
-    "black": 59,
-    "green": 30
-  },
   "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/snow-globe-1798025331504550.png": {
     "teal": 33
   },
   "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/space-cat-1798025331504552.png": {
     "purple": 36
-  },
-  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/star-fishing-1798025331504555.png": {
-    "blue": 53
-  },
-  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/storybook-1798025331504558.png": {
-    "red": 44
-  },
-  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/sunset-swing-1798025331504560.png": {
-    "orange": 44
-  },
-  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/treehouse-1798025331504562.png": {
-    "teal": 42
-  },
-  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/glowing-doorway-1797978648051949.png": {
-    "purple": 34,
-    "pink": 29
-  },
-  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/camper-van-1797978648051946.png": {
-    "red": 33
   },
   "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/firefly-jar-1797978648051947.png": {
     "black": 60
@@ -79,21 +236,8 @@
     "purple": 56,
     "pink": 22
   },
-  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/lantern-boat-1797978648051951.png": {
-    "teal": 40,
-    "blue": 20
-  },
   "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/lost-sheep-1797978648051952.png": {
     "purple": 63
-  },
-  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/night-train-1797978648051953.png": {
-    "red": 30
-  },
-  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/phone-booth-1797978648051955.png": {
-    "blue": 79
-  },
-  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/stairway-1797978648051955.png": {
-    "green": 40
   },
   "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/lantern-boat-1797980741166387.png": {
     "teal": 37
