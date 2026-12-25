@@ -1,6 +1,29 @@
 {
-  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/last-ride-1798235987868877.png": {
-    "purple": 43
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/rising-lanterns-1798233169239286.png": {
+    "purple": 36
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/crossing-1798233169239287.png": {
+    "black": 52,
+    "purple": 40
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/patience-1798233169239290.png": {
+    "black": 66,
+    "blue": 34
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/let-go-1798233169239292.png": {
+    "black": 86
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/threshold-1798233169239293.png": {
+    "black": 83
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/last-autumn-leaf-1798233169239296.png": {
+    "black": 93
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/sand-and-time-1798233169239300.png": {
+    "black": 91
+  },
+  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/quiet-cabin-1798233169239303.png": {
+    "blue": 86
   },
   "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/hidden-falls-1798235987868878.png": {
     "black": 51,
@@ -55,13 +78,6 @@
   "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/star-chart-1798233169239285.png": {
     "black": 90
   },
-  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/rising-lanterns-1798233169239286.png": {
-    "purple": 36
-  },
-  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/crossing-1798233169239287.png": {
-    "black": 52,
-    "purple": 40
-  },
   "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/spiral-arm-1798233169239288.png": {
     "black": 89
   },
@@ -69,18 +85,8 @@
     "blue": 43,
     "purple": 20
   },
-  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/patience-1798233169239290.png": {
-    "black": 66,
-    "blue": 34
-  },
   "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/incense-1798233169239291.png": {
     "black": 97
-  },
-  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/let-go-1798233169239292.png": {
-    "black": 86
-  },
-  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/threshold-1798233169239293.png": {
-    "black": 83
   },
   "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/moonstair-1798233169239294.png": {
     "black": 68,
@@ -88,9 +94,6 @@
   },
   "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/sundown-drive-1798233169239295.png": {
     "purple": 31
-  },
-  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/last-autumn-leaf-1798233169239296.png": {
-    "black": 93
   },
   "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/swell-1798233169239297.png": {
     "blue": 56
@@ -102,18 +105,12 @@
   "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/resting-pulse-1798233169239299.png": {
     "black": 92
   },
-  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/sand-and-time-1798233169239300.png": {
-    "black": 91
-  },
   "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/orrery-1798233169239301.png": {
     "black": 97
   },
   "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/way-out-1798233169239302.png": {
     "black": 60,
     "purple": 40
-  },
-  "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/quiet-cabin-1798233169239303.png": {
-    "blue": 86
   },
   "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/tether-1798233169239304.png": {
     "blue": 37
