@@ -1,6 +1,146 @@
 [
   {
     "author": "Introdructor",
+    "name": "Lantern_Night",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/lantern-night-1798642735175238.jpg",
+    "collections": "Sceneries",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_lantern-night-1798642735175238.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Rainbow_Falls",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/rainbow-falls-1798642735175249.jpg",
+    "collections": "Sceneries",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_rainbow-falls-1798642735175249.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Alpine_Gondola",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/alpine-gondola-1798642735175252.jpg",
+    "collections": "Sceneries",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_alpine-gondola-1798642735175252.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Terrace_Pagoda",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/terrace-pagoda-1798642735175255.jpg",
+    "collections": "Sceneries",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_terrace-pagoda-1798642735175255.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Whale_Dusk",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/whale-dusk-1798642735175260.jpg",
+    "collections": "Sceneries",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_whale-dusk-1798642735175260.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Island_Hut",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/island-hut-1798642735175262.jpg",
+    "collections": "Sceneries",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_island-hut-1798642735175262.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Spring_Torii",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/spring-torii-1798642735175267.jpg",
+    "collections": "Sceneries",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_spring-torii-1798642735175267.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Desert_Arch",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/desert-arch-1798642735175270.jpg",
+    "collections": "Sceneries",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_desert-arch-1798642735175270.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Aurora_Church",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/aurora-church-1798642735175273.jpg",
+    "collections": "Sceneries",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_aurora-church-1798642735175273.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Crag_Castle",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/crag-castle-1798642735175276.jpg",
+    "collections": "Sceneries",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_crag-castle-1798642735175276.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Morning_Brig",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/morning-brig-1798642735175278.jpg",
+    "collections": "Sceneries",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_morning-brig-1798642735175278.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Autumn_Swing",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/autumn-swing-1798642735175281.jpg",
+    "collections": "Sceneries",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_autumn-swing-1798642735175281.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Tulip_Windmill",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/tulip-windmill-1798642735175284.jpg",
+    "collections": "Sceneries",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_tulip-windmill-1798642735175284.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Lavender_Balloon",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/lavender-balloon-1798642735175288.jpg",
+    "collections": "Sceneries",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_lavender-balloon-1798642735175288.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Valley_Viaduct",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/valley-viaduct-1798642735175291.jpg",
+    "collections": "Sceneries",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_valley-viaduct-1798642735175291.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Winter_Fjord",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/winter-fjord-1798642735175294.jpg",
+    "collections": "Sceneries",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_winter-fjord-1798642735175294.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Harbour_Chapel",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/harbour-chapel-1798642735175298.jpg",
+    "collections": "Sceneries",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_harbour-chapel-1798642735175298.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Evening_Farmstead",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/evening-farmstead-1798642735175300.jpg",
+    "collections": "Sceneries",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_evening-farmstead-1798642735175300.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "River_Boathouse",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/river-boathouse-1798642735175303.jpg",
+    "collections": "Sceneries",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_river-boathouse-1798642735175303.jpg"
+  },
+  {
+    "author": "Introdructor",
+    "name": "Night_Observatory",
+    "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/night-observatory-1798642735175307.jpg",
+    "collections": "Sceneries",
+    "thumbnail": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/thumb540_night-observatory-1798642735175307.jpg"
+  },
+  {
+    "author": "Introdructor",
     "name": "Rising Lanterns",
     "url": "https://raw.githubusercontent.com/Introdructor/wallique_walls/main/rising-lanterns-1798233169239286.png",
     "collections": "Amoled",
